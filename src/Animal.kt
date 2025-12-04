@@ -6,7 +6,10 @@ abstract class Animal(val name: String, var age: Int) {
         return "$name, $age"
     }
 
-    abstract fun makeSound()
+    interface Voice {
+        val sound: String
+        fun makeSound()
+    }
 
     abstract fun sleep()
 }

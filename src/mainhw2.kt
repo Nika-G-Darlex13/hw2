@@ -4,20 +4,20 @@ fun main() {
     val myDog = Dog("Бублик", 5)
     val myCat = Cat("Муська", 3)
 
-    val randomAnimal: Animal = myCat
+    val selectedAnimal: Animal = myCat
 
-    print("${myDog.name} говорит: ")
-    myDog.makeSound()
+    println("Имя собаки: ${myDog.name}, возраст: ${myDog.age}")
+    println("Имя кошки: ${myCat.name}, возраст: ${myCat.age}")
 
-    print("${myCat.name} говорит: ")
-    myCat.makeSound()
+    println("${myDog.name} говорит: ${myDog.sound}")
+
+    println("${myCat.name} говорит: ${myCat.sound}")
 
     print("${myDog.name} ")
     myDog.sleep()
 
     print("${myCat.name} ")
-    myDog.sleep()
+    myCat.sleep()
 
-    print("Переменная Animal содержит данные о Cat: ")
-    randomAnimal.makeSound()
+    println("Переменная Animal содержит данные о Cat: ${myCat.sound}")
 }
